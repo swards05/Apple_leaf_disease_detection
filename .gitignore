@@ -1,0 +1,18 @@
+# Dataset folder
+dataset/
+
+# Zip files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large model checkpoints (optional)
+*.pth

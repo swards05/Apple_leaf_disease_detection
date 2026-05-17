@@ -1,0 +1,15 @@
+                      precision    recall  f1-score   support
+
+Alternaria leaf spot       0.80      0.88      0.84        64
+          Brown spot       1.00      0.97      0.98        63
+   Frogeye leaf spot       0.95      0.99      0.97       478
+           Grey spot       0.92      0.87      0.89        52
+              Health       0.90      0.94      0.92        78
+              Mosaic       1.00      0.95      0.97        57
+      Powdery mildew       0.96      0.95      0.95       179
+                Rust       0.99      0.95      0.97       414
+                Scab       0.97      0.96      0.97       813
+
+            accuracy                           0.96      2198
+           macro avg       0.94      0.94      0.94      2198
+        weighted avg       0.96      0.96      0.96      2198
